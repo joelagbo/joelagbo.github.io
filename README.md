@@ -1,11 +1,11 @@
 👨‍💻 Agbo Joel - Personal Portfolio Website
 
-![Portfolio Preview](assets/.png)
+![Portfolio Preview](assets/portfolio_preview.png)
 Welcome to the repository for my personal portfolio website! This project is a fully responsive, single-page application designed to showcase my **Technical And Content writing** projects, experience, and education. 
 
 It features a modern **Glassmorphism** aesthetic, smooth animations, and a mobile-first architecture.
 
-🔗 **[View Live Demo](https://github.com/joelagbo.github.io)**
+🔗 **[View Live Demo](https://joelagbo.github.io/)**
 
 ---
 
@@ -45,7 +45,7 @@ You only need a web browser (like Chrome, Edge, or Firefox) and a text editor (l
 **Option A (Clone directly Using Git):**
 On your terminal/command prompt, run:
 ```bash
-git clone https://github.com/joelagbo/myportfolio.git
+git clone https://github.com/joelagbo/joelagbo.github.io
 ```
 
 **Option B (Download and Edit file):** 
