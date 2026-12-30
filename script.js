@@ -531,7 +531,8 @@ function initActiveNav() {
 // ── PROJECTS FILTER ───────────────────────────────────
 function initProjectFilter() {
     const toggleSwitch = document.querySelector('.toggle-switch');
-    const projectCards = document.querySelectorAll('.project-card');
+    // Only cards in the writing grid are filtered; the "Built by me" cards stay visible.
+    const projectCards = document.querySelectorAll('.project-card[data-category]');
     
     if(!toggleSwitch || projectCards.length === 0) return;
 

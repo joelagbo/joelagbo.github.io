@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=3.0">
+    <link rel="stylesheet" href="style.css?v=3.1">
     <script>
         (function() {
             const theme = localStorage.getItem('theme') || 'light';
@@ -615,6 +615,93 @@
                     </ul>
                 </div>
             </div>
+            <!-- Products and platforms built by Joel -->
+            <div class="section-header built-header reveal" id="built">
+                <div class="section-badge"><i class="fas fa-rocket"></i> BUILT BY ME</div>
+                <h3 class="section-title built-title">Products and platforms I build</h3>
+            </div>
+
+            <div class="projects-grid built-grid">
+                <!-- WantToBuy -->
+                <div class="project-card built-card reveal" style="animation-delay: 0.1s;">
+                    <div class="project-header">
+                        <h4>WantToBuy</h4>
+                        <span class="project-tag">Marketplace</span>
+                    </div>
+                    <div class="project-hero">
+                        <img src="assets/projects/wanttobuy.png" alt="WantToBuy, a buyer-led marketplace" class="project-img" loading="lazy">
+                    </div>
+                    <p class="project-desc">A buyer-led marketplace where buyers post what they want to buy and sellers send them proposals. Works worldwide, with prices in your own currency.</p>
+                    <a href="https://wanttobuy.market/" class="btn btn-white btn-pill full-width">Visit wanttobuy.market <i class="fas fa-arrow-up-right-from-square"></i></a>
+
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Buyers post requests, sellers send proposals</li>
+                        <li><i class="fas fa-check"></i> Global locations and multi-currency prices</li>
+                        <li><i class="fas fa-check"></i> Pay directly or on delivery</li>
+                    </ul>
+                </div>
+
+                <!-- FaithApp -->
+                <div class="project-card built-card reveal" style="animation-delay: 0.2s;">
+                    <div class="project-header">
+                        <h4>FaithApp</h4>
+                        <span class="project-tag">Christian app</span>
+                    </div>
+                    <div class="project-hero">
+                        <img src="assets/projects/faithapp.png" alt="FaithApp logo" class="project-img" loading="lazy">
+                    </div>
+                    <p class="project-desc">A Christian devotional and journal app with Congregation Circles, where church communities pray, share and stay connected.</p>
+                    <a href="https://www.ourfaithapp.com/" class="btn btn-white btn-pill full-width">Visit ourfaithapp.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://play.google.com/store/apps/details?id=com.faithapp.app" class="btn btn-white btn-pill full-width built-play"><i class="fab fa-google-play"></i> Get it on Google Play</a>
+
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Daily devotionals and a personal journal</li>
+                        <li><i class="fas fa-check"></i> Congregation Circles for church communities</li>
+                        <li><i class="fas fa-check"></i> Available on Google Play</li>
+                    </ul>
+                </div>
+
+                <!-- Correspond -->
+                <div class="project-card built-card reveal" style="animation-delay: 0.3s;">
+                    <div class="project-header">
+                        <h4>Correspond</h4>
+                        <span class="project-tag">Scheduling</span>
+                    </div>
+                    <div class="project-hero">
+                        <img src="assets/projects/correspond.png" alt="Correspond, a scheduling and booking app" class="project-img" loading="lazy">
+                    </div>
+                    <p class="project-desc">A scheduling and booking app for personal and business calls on WhatsApp, Google Meet, Zoom and more. Share one link, get booked and get paid.</p>
+                    <a href="https://getcorrespond.com/" class="btn btn-white btn-pill full-width">Visit getcorrespond.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://play.google.com/store/apps/details?id=com.correspond.app" class="btn btn-white btn-pill full-width built-play"><i class="fab fa-google-play"></i> Get it on Google Play</a>
+
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Booking links, polls and invite links</li>
+                        <li><i class="fas fa-check"></i> Paid call types and paid group invites</li>
+                        <li><i class="fas fa-check"></i> Enterprise plans and the Corresponder AI assistant</li>
+                    </ul>
+                </div>
+
+                <!-- VerkleTree -->
+                <div class="project-card built-card reveal" style="animation-delay: 0.1s;">
+                    <div class="project-header">
+                        <h4>VerkleTree</h4>
+                        <span class="project-tag">Web3 marketing</span>
+                    </div>
+                    <div class="project-hero">
+                        <img src="assets/projects/verkletree.png" alt="VerkleTree logo" class="project-img" loading="lazy">
+                    </div>
+                    <p class="project-desc">Provable Web3 Marketing: a Web3 marketing and education blog by Candescence Studios, with guides, explainers and crypto tech news.</p>
+                    <a href="https://verkletree.com/" class="btn btn-white btn-pill full-width">Visit verkletree.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Web3 and crypto explainers</li>
+                        <li><i class="fas fa-check"></i> Crypto technology news briefs</li>
+                        <li><i class="fas fa-check"></i> Content built on proof</li>
+                    </ul>
+                </div>
+
+            </div>
+
             <div class="charity-banner reveal">
                 <i class="fas fa-heart"></i> Contributing to projects that push the boundaries of technology for social good.
             </div>
@@ -722,6 +809,6 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
 
-    <script src="script.js?v=3.0"></script>
+    <script src="script.js?v=3.1"></script>
 </body>
 </html>
