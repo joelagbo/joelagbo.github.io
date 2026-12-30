@@ -914,3 +914,9 @@ h1, h2, h3, h4, h5, h6,
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
+/* Products and platforms built by Joel */
+.built-header { margin-top: 80px; margin-bottom: 0; }
+.built-title { font-size: 2.25rem; margin-bottom: 0; }
+.built-grid { align-items: stretch; }
+.built-card .built-play { margin-top: 12px; }
+.built-card .project-desc { margin-bottom: 24px; }
